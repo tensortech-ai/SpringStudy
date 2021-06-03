@@ -32,11 +32,11 @@
 		</dependency>
 
 		<!-- https://github.com/Tradeshift/spring-rabbitmq-tuning/wiki -->
-		<!-- <dependency>
+		<dependency>
 			<groupId>com.tradeshift</groupId>
 			<artifactId>spring-rabbitmq-tuning-lib</artifactId>
 			<version>0.0.1</version>
-		</dependency> -->
+		</dependency>
 
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
